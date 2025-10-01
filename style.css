@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+    background: ghostwhite;
+}
+h2{
+    text-align: center;
+}
+.mainBox{
+    max-width: 500px;
+    height: auto;
+    padding: 20px;
+    margin: auto;
+    border: 2px solid black;
+    background-color: aqua;
+}
+label{
+    display: block;
+    margin: 10px 0 10px;
+}
+input{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+button{
+  padding: 20px;
+  width:95%;
+  background: rgb(185, 241, 102);
+  color: red;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+.result{
+    margin-top: 20px;
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    height: 150px;
+    background: rgb(243, 243, 156)
+    
+}
+.passed{
+    color: cornflowerblue;
+    font-weight: bold;
+}
+.failed{
+    color: red;
+    font-weight: bold;
+}
